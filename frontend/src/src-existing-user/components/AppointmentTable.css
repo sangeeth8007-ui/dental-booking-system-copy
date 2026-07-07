@@ -1,0 +1,211 @@
+/* ================= WRAPPER ================= */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 15px;
+}
+
+/* ================= TABLE ================= */
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+/* ================= HEADER ================= */
+.custom-table thead {
+  background-color: #4caf93;
+}
+
+.custom-table th {
+  color: white;
+  font-weight: 700;
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #d1d5db;
+}
+
+/* ================= BODY ================= */
+.custom-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #d1d5db;
+  color: #1e293b;
+  vertical-align: middle;
+}
+
+/* ================= ROW COLORS ================= */
+.custom-table tbody tr:nth-child(odd) {
+  background-color: #f9fafb;
+}
+
+.custom-table tbody tr:nth-child(even) {
+  background-color: #e5e7eb;
+}
+
+/* ================= HOVER ================= */
+.custom-table tbody tr:hover {
+  background-color: #e0f2fe;
+  transition: 0.2s;
+}
+
+/* ================= BUTTON BASE ================= */
+.btn-small {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* ================= ACTION BUTTON WRAPPER ================= */
+.action-buttons {
+  margin-top: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ================= EDIT / RESCHEDULE BUTTON ================= */
+.edit-btn {
+  background-color: #4caf93;
+  color: #ffffff;
+  margin-left: 5px;
+}
+
+.edit-btn:hover {
+  background-color: #439d85;
+}
+
+/* ================= CANCEL BUTTON ================= */
+.cancel-btn {
+  background-color: #ef4444;
+  color: #ffffff;
+  margin-left: 6px;
+}
+
+.cancel-btn:hover {
+  background-color: #dc2626;
+}
+
+/* ================= COMPLETE BUTTON ================= */
+.complete-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.complete-btn:hover {
+  background-color: #218838;
+}
+
+/* ================= STATUS BADGES ================= */
+.status-completed {
+  background-color: #28a745;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-cancelled {
+  background-color: #dc3545;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* ================= RESCHEDULE TEXT ================= */
+.rescheduled-text {
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #1e293b;
+}
+
+/* ================= DATE INPUT ================= */
+.date-input-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.date-input {
+  padding: 6px 10px;
+  font-size: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  background: #ffffff;
+}
+
+/* ================= CONFIRM POPUP ================= */
+.confirm-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.confirm-popup {
+  position: relative;
+  width: 90%;
+  max-width: 380px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.confirm-popup h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #1e293b;
+}
+
+.confirm-popup p {
+  margin: 0 0 18px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.popup-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #444;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .custom-table th,
+  .custom-table td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .btn-small {
+    padding: 5px 9px;
+    font-size: 12px;
+  }
+
+  .status-completed,
+  .status-cancelled,
+  .status-upcoming {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+}

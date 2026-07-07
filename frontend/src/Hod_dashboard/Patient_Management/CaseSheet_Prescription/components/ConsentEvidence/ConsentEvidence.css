@@ -1,0 +1,70 @@
+.consent-evidence .evidence-block {
+  margin-bottom: 20px;
+}
+
+.consent-evidence .evidence-block:last-child {
+  margin-bottom: 0;
+}
+
+.consent-evidence .evidence-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-text);
+  margin-bottom: 8px;
+}
+
+.consent-evidence .evidence-file-input {
+  display: block;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: var(--font-family);
+  width: 100%;
+  cursor: pointer;
+  background-color: var(--white);
+}
+
+.consent-evidence .evidence-file-input::-webkit-file-upload-button {
+  background-color: var(--primary-green);
+  color: var(--white);
+  border: none;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 12px;
+}
+
+.consent-evidence .evidence-file-input::-webkit-file-upload-button:hover {
+  background-color: var(--primary-green-light);
+}
+
+.consent-evidence .file-name-display {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--primary-green);
+}
+
+.consent-evidence .file-name-display strong {
+  color: var(--black);
+}
+
+.consent-evidence .evidence-btn {
+  background-color: var(--primary-green);
+  color: var(--white);
+  border: none;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: var(--font-family);
+  transition: background-color 0.2s;
+}
+
+.consent-evidence .evidence-btn:hover {
+  background-color: var(--primary-green-light);
+}

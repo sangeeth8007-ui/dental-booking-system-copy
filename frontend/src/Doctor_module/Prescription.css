@@ -1,0 +1,279 @@
+.prescription-container {
+  padding: 25px;
+  background: #f6fff8;
+  border-radius: 12px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  font-weight: 600;
+  font-size: 24px;
+  color: #2f8f84;
+  margin-bottom: 20px;
+}
+.logo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-img {
+  width: 120px;   /* adjust size */
+  height: auto;
+  margin-bottom: 10px;
+}
+/* TABLE */
+.prescription-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: visible;
+  border: 1px solid #e0e0e0;
+}
+
+.prescription-table th {
+  background: #3aa99b;
+  color: white;
+  padding: 10px;
+  font-size: 13px;
+  text-align: center;
+  border-right: 1px solid #ffffff33;
+}
+
+.prescription-table th p {
+  margin: 0;
+  font-size: 11px;
+  font-weight: normal;
+}
+
+.prescription-table th:last-child {
+  border-right: none;
+}
+
+.prescription-table td {
+  padding: 12px 8px;
+  text-align: center;
+  vertical-align: middle;
+  border-right: 1px solid #e0e0e0;
+}
+
+.prescription-table td:last-child {
+  border-right: none;
+}
+
+.prescription-table tbody tr {
+  border-bottom: 1px solid #e8f5e9;
+}
+
+.prescription-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.prescription-table tbody tr:hover {
+  background: #f1f8f4;
+}
+
+/* INPUT STYLE (clean professional look) */
+.prescription-table input,
+.prescription-table select {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #c8e6c9;
+  outline: none;
+  padding: 6px;
+  background: transparent;
+  text-align: center;
+  font-size: 13px;
+}
+
+.prescription-table input:focus,
+.prescription-table select:focus {
+  border-bottom: 2px solid #3aa99b;
+}
+
+/* READONLY FIELD (TOTAL QTY) */
+.prescription-table input[readonly] {
+  border-bottom: none;
+  font-weight: 600;
+  color: #2f8f84;
+  background: transparent;
+}
+
+/* SUGGESTIONS */
+.suggestion-box {
+  position: relative;
+}
+
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border: 1px solid #ccc;
+  width: 100%;
+  z-index: 9999;
+  max-height: 150px;
+  overflow-y: auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.suggestions div {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.suggestions div:hover {
+  background: #e8f5e9;
+}
+
+/* DOSAGE */
+.dosage {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.dose-box {
+  width: 32px;
+  height: 30px;
+  border: 1px solid #a5d6a7;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.dose-box.active {
+  background: #3aa99b;
+  color: white;
+  font-weight: bold;
+  border: none;
+}
+
+/* BUTTONS */
+.add-btn {
+  background: #3aa99b;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #2f8f84;
+}
+
+/* BUTTON GROUP */
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* ADVICE */
+.advice-section {
+  margin-top: 25px;
+}
+
+.advice-section textarea {
+  width: 100%;
+  border: 1px solid #c8e6c9;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* VISIT */
+.visit-section {
+  margin-top: 20px;
+}
+
+.visit-section input {
+  width: 250px;
+  border: 1px solid #c8e6c9;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* SAVE BUTTONS */
+.buttons {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.save-btn,
+.print-btn {
+  background: #3aa99b;
+  color: white;
+  padding: 10px 25px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* HEADER */
+.header {
+  position: relative;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background: #3aa99b;
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* LOGO */
+.logo-section {
+  margin-bottom: 10px;
+}
+
+.logo-placeholder {
+  width: 60px;
+  height: 60px;
+  background: #d0f0ec;
+  border-radius: 50%;
+  margin: 0 auto 5px;
+}
+
+/* PATIENT SECTION */
+.patient-section {
+  margin-bottom: 25px;
+}
+
+.patient-section .row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.patient-section input,
+.patient-section select {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #c8e6c9;
+  border-radius: 6px;
+}
+
+.patient-section textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #c8e6c9;
+  border-radius: 6px;
+}

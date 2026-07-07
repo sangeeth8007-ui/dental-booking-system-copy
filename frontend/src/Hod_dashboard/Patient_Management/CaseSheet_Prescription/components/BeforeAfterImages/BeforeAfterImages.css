@@ -1,0 +1,93 @@
+.before-after-images {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--gray-border);
+}
+
+/* perfectly aligned 2-column layout */
+.before-after-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+}
+
+.before-after-card {
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  background: #fff;
+  padding: 14px;
+  min-height: 130px; /* equal visual height */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.before-after-label {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--primary-green);
+  line-height: 1.3;
+}
+
+.before-after-upload-btn {
+  align-self: flex-start;
+  border: none;
+  border-radius: 6px;
+  background: var(--primary-green);
+  color: #fff;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.before-after-upload-btn:hover {
+  background: var(--primary-green-light);
+}
+
+.before-after-file-name {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--gray-text);
+  word-break: break-word;
+}
+
+/* keep file input hidden */
+.hidden-file-input {
+  display: none;
+}
+
+.before-after-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.before-after-remove-btn {
+  background: #fff5f5;
+  color: #b42318;
+  border: 1px solid #fda29b;
+}
+
+.before-after-remove-btn:hover {
+  background: #fee4e2;
+}
+
+/* optional: make both action buttons same height */
+.before-after-actions .before-after-upload-btn {
+  min-height: 36px;
+}
+
+/* mobile stack */
+@media (max-width: 780px) {
+  .before-after-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .before-after-card {
+    min-height: auto;
+  }
+}

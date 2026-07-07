@@ -1,0 +1,54 @@
+.other-findings .voice-input textarea {
+  min-height: 100px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  resize: vertical;
+}
+
+.other-findings .voice-input textarea:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 2px var(--primary-green-lighter);
+}
+
+.xray-attach-group {
+  margin-top: 10px;
+}
+
+.xray-btn {
+  background-color: var(--primary-green);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-family: var(--font-family);
+  font-weight: 600;
+}
+
+.xray-btn:hover {
+  background-color: #1b5e20;
+}
+
+.hidden-file-input {
+  display: none;
+}
+
+.xray-preview {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--primary-green-light);
+  border-radius: 8px;
+  background: var(--primary-green-lighter);
+}
+
+.xray-filename {
+  font-size: 13px;
+  color: var(--primary-green);
+  font-weight: 600;
+  font-family: var(--font-family);
+}

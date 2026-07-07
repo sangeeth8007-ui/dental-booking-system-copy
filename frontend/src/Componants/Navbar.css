@@ -1,0 +1,102 @@
+.custom-navbar {
+  background-color: rgb(220, 239, 237);
+  border-bottom: 2px solid #e8f5f1;
+  z-index: 9999;
+}
+
+.Dentistry-name {
+  color: #4caf93;
+  font-size: 20px;
+  font-weight: 500;
+}
+.navbar-nav{
+  margin-left: 250px;
+}
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 8px 14px !important;
+  transition: 0.3s;
+
+}
+
+.nav-link:hover {
+  color: #4caf93 !important;
+  background: rgba(76, 175, 147, 0.12);
+}
+
+.hospital-btn {
+  background-color: #4caf93 !important;
+  color: white !important;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(76, 175, 147, 0.4);
+  transition: 0.3s;
+}
+
+.hospital-btn:hover {
+  background-color: #329a7c !important;
+  transform: translateY(-2px);
+}
+.logo-image {
+  height: 60px;
+}
+/* .navbar{
+  margin: -5px 0px;
+} */
+ 
+/* .dentistry-name {
+  font-size: 8px;
+  font-weight: 600;
+  color: #4caf93;
+  padding-left: 63px;
+} */
+.dentistry-name {
+  font-size: 13px;
+  margin-top: 2px;
+  font-weight: 600;
+  color: #4caf93;
+  padding-left: 11px;
+  /* margin-bottom: -10px; */
+}
+
+@media (max-width: 991px) {
+
+  .navbar-collapse {
+    background-color: rgb(220, 239, 237);
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  }
+  .dentistry-name{
+    font-size: 8.5px;
+  }
+  .navbar-nav{
+  margin-left: -0px;
+  }
+  .logo-image {
+  height: 40px;
+  }
+
+}
+.language-switcher {
+  display: flex;
+  gap: 10px;
+  margin-left: 20px;
+}
+
+.language-switcher button {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: none;
+  background-color: #0f9d58;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.language-switcher button:hover {
+  background-color: #0c7c45;
+}

@@ -1,0 +1,35 @@
+.pdf-container {
+  width: 800px;
+  padding: 20px;
+  background: white;
+}
+
+.pdf-title {
+  text-align: center;
+  color: #2f8f84;
+  margin-bottom: 20px;
+}
+
+.pdf-patient {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.pdf-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.pdf-table th {
+  background: #3aa99b;
+  color: white;
+  padding: 8px;
+}
+
+.pdf-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
